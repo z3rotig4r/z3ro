@@ -124,12 +124,11 @@
   });
 
   /* ------------------------------------------------------------------
-     3D stack: desktop only, after load, once
+     3D stack: after load, unless the visitor asked for less motion or data
   ------------------------------------------------------------------ */
-  const wide = window.matchMedia("(min-width: 901px)").matches;
   const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const saveData = navigator.connection?.saveData === true;
-  if (wide && !calm && !saveData) {
+  if (!calm && !saveData) {
     const start = () => import("./scene.js").then((m) => m.mount(stack)).catch(() => {
       stack.classList.remove("is-3d");
     });
