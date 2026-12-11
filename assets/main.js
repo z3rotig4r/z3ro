@@ -78,7 +78,7 @@
   }
 
   async function refreshPRs() {
-    const q = encodeURIComponent("author:z3rotig4r type:pr is:merged -user:z3rotig4r");
+    const q = encodeURIComponent("author:z3rotig4r type:pr is:merged org:eGovFramework");
     const res = await fetch(`https://api.github.com/search/issues?q=${q}&sort=created&order=desc&per_page=6`, {
       headers: { Accept: "application/vnd.github+json" },
     });

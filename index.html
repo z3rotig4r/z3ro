@@ -113,8 +113,8 @@
         <p class="block__more"><a href="https://github.com/z3rotig4r?tab=repositories" data-goatcounter-click="out-repos">GitHub에서 전체 저장소 보기</a></p>
 
         <h3 class="block__sub" id="contributions">다른 프로젝트에 병합된 PR</h3>
-        <p class="block__note">전자정부 표준프레임워크(eGovFramework) 저장소에 병합된 PR이 <strong data-pr-total>115</strong>건입니다. <span data-pr-asof>2026년 12월 6일</span> 기준. 이 기여로 2026 표준프레임워크 컨트리뷰션 소스코드개선 최우수상을 받았습니다.</p>
-        <h4 class="block__minor">주요 수정</h4>
+        <p class="block__note">2026 표준프레임워크 컨트리뷰션 기간(2026.5.19 ~ 9.18)에 전자정부 표준프레임워크(eGovFramework) 5개 저장소에 PR 130건을 제출했고, 이 중 128건이 병합됐습니다. 아이디어 제안 9건 중 6건은 직접 구현해 병합했습니다. 이 기여로 소스코드개선 최우수상과 아이디어제안 우수상을 받았습니다. 현재 GitHub에서 eGovFramework 저장소에 병합된 PR은 <strong data-pr-total>115</strong>건입니다(<span data-pr-asof>2026년 12월 6일</span> 기준). VS Code 확장 저장소(egovframe-vscode-initializr)가 2026년 12월 1일 새로 만들어져 그 저장소의 PR 13건이 GitHub 목록에서 빠졌기 때문이며, 코드 변경은 새 저장소에 남아 있습니다.</p>
+        <h4 class="block__minor">주요 기여</h4>
         <ul class="rows rows--compact">
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-runtime/pull/299" data-goatcounter-click="pr-uuid"><span class="row__desc">동시 생성 시 중복 UUID 제거<small>16스레드가 5,000건씩 만들 때 1,700건대까지 나던 중복을 0건으로</small></span><span class="row__meta"><span>egovframe-runtime #299</span></span></a></li>
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-runtime/pull/254" data-goatcounter-click="pr-xxe"><span class="row__desc">XML 파서 XXE 방어<small>SAX 검증 서비스에 외부 엔티티 차단을 적용하고 JAXP 파서로 교체</small></span><span class="row__meta"><span>egovframe-runtime #254</span></span></a></li>
@@ -122,6 +122,19 @@
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-common-components/pull/1088" data-goatcounter-click="pr-xss"><span class="row__desc">XSS 이스케이프 성능 개선<small>문자열 누적을 바꿔 O(n²)를 O(n)으로</small></span><span class="row__meta"><span>egovframe-common-components #1088</span></span></a></li>
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/pull/52" data-goatcounter-click="pr-hybrid"><span class="row__desc">RAG 하이브리드 검색<small>키워드와 벡터 검색 결과를 RRF로 합치는 retriever 추가</small></span><span class="row__meta"><span>egovframe-ai-rag #52</span></span></a></li>
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/pull/39" data-goatcounter-click="pr-pii"><span class="row__desc">RAG 색인 PII 마스킹<small>색인 단계에서 개인정보를 가리는 선택형 transformer 추가</small></span><span class="row__meta"><span>egovframe-ai-rag #39</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-common-components/pull/1191" data-goatcounter-click="pr-magic"><span class="row__desc">파일 확장자 위변조 검증<small>파일 매직넘버(시그니처)로 실제 형식을 확인하는 검증 유틸 추가</small></span><span class="row__meta"><span>egovframe-common-components #1191</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-common-components/pull/1192" data-goatcounter-click="pr-chosung"><span class="row__desc">한글 초성 검색<small>한글 초성 추출과 초성 검색 유틸 추가</small></span><span class="row__meta"><span>egovframe-common-components #1192</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/pull/62" data-goatcounter-click="pr-injection"><span class="row__desc">RAG 프롬프트 인젝션 가드<small>두 RAG 모듈에 한국어 프롬프트 인젝션 입력 가드 추가(log/block, 기본 OFF)</small></span><span class="row__meta"><span>egovframe-ai-rag #62</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/pull/72" data-goatcounter-click="pr-chunking"><span class="row__desc">RAG 문장 경계 청킹<small>두 RAG 모듈에 한국어 문장 경계를 인지하는 청킹 추가(기본 OFF)</small></span><span class="row__meta"><span>egovframe-ai-rag #72</span></span></a></li>
+        </ul>
+        <h4 class="block__minor">아이디어 제안에서 구현까지</h4>
+        <ul class="rows rows--compact">
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/49" data-goatcounter-click="idea-hybrid"><span class="row__desc">하이브리드(키워드+벡터) 검색·RRF 융합<small>제안 egovframe-ai-rag Issue #49</small></span><span class="row__meta"><span>구현 PR #51, #52</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/36" data-goatcounter-click="idea-pii"><span class="row__desc">색인 파이프라인 개인정보 비식별화<small>제안 egovframe-ai-rag Issue #36</small></span><span class="row__meta"><span>구현 PR #39</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/58" data-goatcounter-click="idea-injection"><span class="row__desc">한국어 프롬프트 인젝션 방어<small>제안 egovframe-ai-rag Issue #58</small></span><span class="row__meta"><span>구현 PR #62</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/71" data-goatcounter-click="idea-chunking"><span class="row__desc">한국어 문장 경계 청킹<small>제안 egovframe-ai-rag Issue #71</small></span><span class="row__meta"><span>구현 PR #72</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/77" data-goatcounter-click="idea-hwp"><span class="row__desc">HWP/HWPX 문단·표 구조 보존<small>제안 egovframe-ai-rag Issue #77</small></span><span class="row__meta"><span>구현 PR #78, #81</span></span></a></li>
+          <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/issues/55" data-goatcounter-click="idea-eval"><span class="row__desc">검색 품질 평가 도구<small>제안 egovframe-ai-rag Issue #55, 메인테이너 요청으로 PoC 병합</small></span><span class="row__meta"><span>구현 PR #61</span></span></a></li>
         </ul>
         <h4 class="block__minor">최근 병합</h4>
         <ul class="rows rows--compact" id="prList">
@@ -132,7 +145,7 @@
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-ai-rag/pull/76"><span class="row__desc">fix: spring-ai 모듈 재색인 시 이전 청크가 삭제되지 않고 누적되는 문제 수정</span><span class="row__meta"><span>egovframe-ai-rag</span><time datetime="2026-08">2026.08</time></span></a></li>
           <li><a class="row" href="https://github.com/eGovFramework/egovframe-msa-edu/pull/97"><span class="row__desc">fix: 예약 검증기가 인스턴스 필드로 판정 결과를 공유해 동시 요청 시 섞이는 문제 수정</span><span class="row__meta"><span>egovframe-msa-edu</span><time datetime="2026-08">2026.08</time></span></a></li>
         </ul>
-        <p class="block__more"><a href="https://github.com/search?q=author%3Az3rotig4r+type%3Apr+is%3Amerged+-user%3Az3rotig4r&amp;type=pullrequests" data-goatcounter-click="out-prs">GitHub에서 병합된 PR 전체 보기</a></p>
+        <p class="block__more"><a href="https://github.com/search?q=author%3Az3rotig4r+type%3Apr+is%3Amerged+org%3AeGovFramework&amp;type=pullrequests" data-goatcounter-click="out-prs">GitHub에서 병합된 PR 전체 보기</a></p>
       </div>
     </section>
 
